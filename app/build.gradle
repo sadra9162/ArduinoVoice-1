@@ -1,7 +1,7 @@
 plugins { id 'com.android.application' }
 android {
     namespace 'com.example.arduinovoice'
-    compileSdk 35
+    compileSdk 34
     defaultConfig {
         applicationId 'com.example.arduinovoice'
         minSdk 26
